@@ -6,15 +6,15 @@ My research focus is AI evaluation, benchmark auditing, and the reliability of p
 
 ## Public packages
 
-`benchtruthai` audits published benchmark answer keys and ships corrected answers. It is public on PyPI and GitHub.
+`benchtruthai` 0.1.3 audits published benchmark answer keys and ships corrected answers. It found 34 of 109 shipped answers wrong. MAMO published errata with 38 verified fixes, and IndustryOR rebuilt its set. It is public on [PyPI](https://pypi.org/project/benchtruthai/) and [GitHub](https://github.com/pchi1606/benchtruthai).
 
-`cueaudit` checks multiple choice items against nine item writing rules. It is public on PyPI and GitHub.
+`cueaudit` 0.1.3 checks multiple choice items against nine item writing rules. It is public on [PyPI](https://pypi.org/project/cueaudit/) and [GitHub](https://github.com/pchi1606/cueaudit).
 
-`judgeaudit` audits LLM judge outputs, position bias, and rater agreement. It is an R package and is public on GitHub.
+`judgeaudit` audits LLM judge outputs, position bias, and rater agreement. It is an R package, in review at CRAN, and is public on [GitHub](https://github.com/pchi1606/judgeaudit).
 
-`faithcheck-ai` checks model outputs for faithfulness and consistency. It is public on PyPI and GitHub.
+`faithcheck-ai` 0.1.2 checks model outputs for faithfulness and consistency. It is public on [PyPI](https://pypi.org/project/faithcheck-ai/) and [GitHub](https://github.com/pchi1606/faithcheck-ai). Live demo: https://faithcheck-ai-demo-hfvfgdsuhrgfjdabniwjrq.streamlit.app/
 
-I am a contributor with merged pull requests in Every Eval Ever and other evaluation projects.
+I am a contributor with three merged pull requests in Every Eval Ever and other evaluation projects.
 
 ## Education
 
@@ -23,3 +23,5 @@ M.S. in Information Systems with a Statistics minor, Iowa State University, 2014
 B.E. in Electrical and Electronics Engineering, Anna University, 2008.
 
 Homepage: https://pchi1606.github.io
+
+LinkedIn: https://www.linkedin.com/in/prabhu-r-743302a
