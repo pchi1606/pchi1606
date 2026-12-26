@@ -17,9 +17,13 @@ share.
   you plan how many human labels you need and then measure how well
   the judge agrees with them.
 * [benchtruthai](https://pypi.org/project/benchtruthai/) on PyPI,
-  version 0.1.4. It scores optimization modeling answers against
-  audited reference answers. In the audit behind it, 18 of 109
-  audited reference answers did not hold up under the audit checks.
+  version 0.1.5. It scores optimization modeling answers against
+  audited reference answers. In the audit behind it, 13 of 109
+  audited reference answers were flagged: 5 confirmed errors, 1
+  disputed case, and 7 cases where the text does not say if the
+  answer must use whole numbers. Those 7 are unresolved, not
+  confirmed errors. Another 21 had gaps in the problem text and 1
+  was withdrawn. Those are counted apart.
 * [cueaudit](https://pypi.org/project/cueaudit/) on PyPI, version
   0.1.4. It checks multiple choice benchmark items for writing flaws
   that give away the answer, before any model is tested.
